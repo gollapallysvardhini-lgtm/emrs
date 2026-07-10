@@ -220,20 +220,4 @@ The Emotion-Based Music Recommendation System demonstrates the use of artificial
 
 By identifying user emotions and recommending suitable songs, the system provides an intelligent and interactive music recommendation solution.
 
----
 
-## Author
-
-Gollapally Svardhini
-
----
-
-## GitHub Repository
-
-https://github.com/gollapallysvardhini-lgtm/emrs
-
----
-
-## License
-
-This project is developed for educational and research purposes.
